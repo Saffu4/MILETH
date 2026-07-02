@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Contacto | Milet Rincón — Psicóloga Clínica</title>
+  <meta name="description" content="Contáctame para resolver dudas sobre psicología clínica, servicios o tarifas. Respondo en menos de 24 horas."/>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="assets/css/variables.css"/><link rel="stylesheet" href="assets/css/reset.css"/>
+  <link rel="stylesheet" href="assets/css/layout.css"/><link rel="stylesheet" href="assets/css/components.css"/><link rel="stylesheet" href="assets/css/pages.css"/>
+</head>
+<body><header><nav class="navbar" role="navigation" aria-label="Menú principal"><div class="container"><div class="navbar__inner">
+    <a href="index.html" class="navbar__logo"><div class="navbar__logo-mark">MR</div><div class="navbar__logo-text-wrap"><span class="navbar__logo-name">Milet Rincón</span><span class="navbar__logo-title">Psicóloga Clínica</span></div></a>
+    <button class="navbar__toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>
+    <ul class="navbar__menu" id="navMenu" role="list"><li><a href="index.html" class="navbar__link">Inicio</a></li><li><a href="quien-soy.html" class="navbar__link">Quién Soy</a></li><li><a href="servicios.html" class="navbar__link">Servicios</a></li><li><a href="blog.html" class="navbar__link">Blog</a></li><li><a href="donde-encontrarme.html" class="navbar__link">Ubicación</a></li><li><a href="contacto.html" class="navbar__link active">Contacto</a></li><li><a href="agenda.html" class="navbar__link navbar__cta">Agendar Cita</a></li></ul>
+  </div></div></nav></header>
+<main id="main-content">
+  <section class="page-hero"><div class="container"><h1 class="page-hero__title">Contacto</h1><p class="page-hero__breadcrumb"><a href="index.html">Inicio</a> › Contacto</p></div></section>
+  <section class="section section--pearl">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1.6fr;gap:var(--space-4xl);align-items:start;">
+        <div class="fade-in">
+          <span class="section__eyebrow">Información</span>
+          <h2 style="font-family:var(--font-heading);font-size:var(--fs-2xl);font-weight:var(--fw-regular);color:var(--color-heading);margin-bottom:var(--space-md);">¿Tienes alguna consulta?</h2>
+          <div class="divider divider--left"></div>
+          <p style="color:var(--color-text-light);line-height:1.85;margin:var(--space-xl) 0 var(--space-2xl);">Respondo personalmente cada mensaje en menos de 24 horas hábiles. Si tienes dudas sobre mis servicios, tarifas o cualquier otro aspecto del proceso terapéutico, escríbeme.</p>
+          <div class="location-info__item"><div class="location-info__icon">↗</div><div><div class="location-info__title">Consultorio</div><div class="location-info__detail">Calle 45 #12-30, Consultorio 302<br/>Chapinero, Bogotá D.C., Colombia</div></div></div>
+          <div class="location-info__item"><div class="location-info__icon">↗</div><div><div class="location-info__title">Teléfono / WhatsApp</div><div class="location-info__detail"><a href="tel:+573001234567" style="color:var(--color-primary);">+57 300 123 4567</a></div></div></div>
+          <div class="location-info__item"><div class="location-info__icon">↗</div><div><div class="location-info__title">Correo electrónico</div><div class="location-info__detail"><a href="mailto:hola@miletrincón.com" style="color:var(--color-primary);">hola@miletrincón.com</a></div></div></div>
+          <div class="location-info__item"><div class="location-info__icon">↗</div><div><div class="location-info__title">Horario de respuesta</div><div class="location-info__detail">Lunes – Viernes: 8:00 am – 7:00 pm<br/>Sábado: 9:00 am – 2:00 pm</div></div></div>
+        </div>
+        <div class="agenda-form-card fade-in fade-in--delay-1">
+          <h2 style="font-family:var(--font-heading);font-size:var(--fs-2xl);font-weight:var(--fw-regular);margin-bottom:var(--space-sm);">Enviar mensaje</h2>
+          <p style="font-size:var(--fs-sm);color:var(--color-text-light);margin-bottom:var(--space-2xl);">Respondo personalmente en menos de 24 horas hábiles.</p>
+          <div id="contactSuccess" class="alert alert--success" role="alert">Mensaje recibido. Te responderé a la brevedad posible.</div>
+          <div id="contactError" class="alert alert--error" role="alert">Ocurrió un error. Por favor intenta nuevamente o escríbeme por WhatsApp.</div>
+          <form id="contactForm" novalidate aria-label="Formulario de contacto">
+            <div class="form-row">
+              <div class="form-group"><label class="form-label form-label--required" for="ct-nombre">Nombre</label><input class="form-control" type="text" id="ct-nombre" name="nombre" placeholder="Tu nombre completo" required autocomplete="name"/><span class="form-error" role="alert"></span></div>
+              <div class="form-group"><label class="form-label form-label--required" for="ct-correo">Correo</label><input class="form-control" type="email" id="ct-correo" name="correo" placeholder="tucorreo@ejemplo.com" required autocomplete="email"/><span class="form-error" role="alert"></span></div>
+            </div>
+            <div class="form-group"><label class="form-label form-label--required" for="ct-asunto">Asunto</label><input class="form-control" type="text" id="ct-asunto" name="asunto" placeholder="Indica el motivo de tu consulta" required/><span class="form-error" role="alert"></span></div>
+            <div class="form-group"><label class="form-label form-label--required" for="ct-mensaje">Mensaje</label><textarea class="form-control" id="ct-mensaje" name="mensaje" placeholder="Cuéntame en qué puedo orientarte. Todo es confidencial." rows="6" required></textarea><span class="form-error" role="alert"></span></div>
+            <button type="submit" class="btn btn--primary" style="width:100%;justify-content:center;padding:1rem;">Enviar mensaje</button>
+            <p style="font-size:var(--fs-xs);color:var(--color-text-muted);text-align:center;margin-top:var(--space-md);">Tu información es estrictamente confidencial.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer" role="contentinfo"><div class="container"><div class="footer__grid">
+    <div class="footer__brand"><div style="display:flex;align-items:center;gap:var(--space-md);"><div class="navbar__logo-mark">MR</div><div><div style="font-family:var(--font-heading);font-size:var(--fs-lg);color:#fff;">Milet Rincón</div><div style="font-size:var(--fs-xs);color:rgba(255,255,255,.35);letter-spacing:.1em;text-transform:uppercase;">Psicóloga Clínica</div></div></div><p>Acompañamiento psicológico profesional con rigor clínico.</p><div class="footer__social"><a href="#" aria-label="Instagram">in</a><a href="#" aria-label="Facebook">fb</a><a href="#" aria-label="LinkedIn">li</a></div></div>
+    <div class="footer__col"><h4>Páginas</h4><nav class="footer__links"><a href="index.html">Inicio</a><a href="quien-soy.html">Quién Soy</a><a href="servicios.html">Servicios</a><a href="blog.html">Blog</a><a href="contacto.html">Contacto</a></nav></div>
+    <div class="footer__col"><h4>Servicios</h4><nav class="footer__links"><a href="servicios.html#individual">Individual</a><a href="servicios.html#pareja">Pareja</a><a href="servicios.html#familiar">Familiar</a><a href="servicios.html#infantil">Infantil</a><a href="servicios.html#online">Online</a></nav></div>
+    <div class="footer__col"><h4>Contacto</h4><div class="footer__contact-item"><span class="icon">↗</span><span>Calle 45 #12-30, Of. 302<br/>Bogotá</span></div><div class="footer__contact-item"><span class="icon">↗</span><a href="tel:+573001234567" style="color:rgba(255,255,255,.5);">+57 300 123 4567</a></div><div class="footer__contact-item"><span class="icon">↗</span><a href="mailto:hola@miletrincón.com" style="color:rgba(255,255,255,.5);">hola@miletrincón.com</a></div></div>
+  </div><div class="footer__bottom"><span>© 2025 Milet Rincón — Psicóloga Clínica.</span><span>Bogotá, Colombia</span></div></div></footer>
+  <a href="https://wa.me/573001234567" target="_blank" rel="noopener" class="whatsapp-btn" aria-label="WhatsApp"><div class="whatsapp-btn__pulse" aria-hidden="true"></div><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347"/></svg></a>
+  <button class="back-to-top" aria-label="Volver arriba">↑</button><script src="assets/js/menu.js"></script><script src="assets/js/animations.js"></script><script src="assets/js/form.js"></script><script src="assets/js/main.js"></script>
+</body></html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /components/
+Sitemap: https://www.miletrincón.com/sitemap.xml

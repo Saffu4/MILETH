@@ -1,0 +1,86 @@
+/* ============================================
+   VARIABLES GLOBALES — Milet Rincón Psicóloga
+   Paleta: Ciruela + Gris Perla
+   ============================================ */
+
+:root {
+  /* ── Paleta principal ── */
+  --color-primary:        #6B2D5E;   /* Ciruela oscuro — acción principal */
+  --color-primary-mid:    #8B3D7A;   /* Ciruela medio — hover */
+  --color-primary-light:  #C89BBE;   /* Ciruela claro — acentos suaves */
+  --color-primary-pale:   #F0E6ED;   /* Ciruela muy pálido — fondos */
+
+  /* ── Paleta secundaria ── */
+  --color-pearl:          #F4F4F2;   /* Gris perla — fondo general */
+  --color-pearl-dark:     #E8E8E5;   /* Gris perla oscuro — secciones alternas */
+  --color-slate:          #D6D3D8;   /* Gris pizarra suave — bordes */
+  --color-white:          #FFFFFF;
+
+  /* ── Texto ── */
+  --color-text:           #2C2C2C;   /* Casi negro — texto principal */
+  --color-text-light:     #5A5A5A;   /* Gris medio — texto secundario */
+  --color-text-muted:     #9A9A9A;   /* Gris claro — placeholders */
+  --color-heading:        #1A1A1A;   /* Negro suave — títulos */
+
+  /* ── Tipografía ── */
+  --font-heading:         'Cormorant Garamond', 'Georgia', serif;
+  --font-body:            'Inter', 'Open Sans', sans-serif;
+
+  /* Escala tipográfica */
+  --fs-xs:    0.75rem;
+  --fs-sm:    0.875rem;
+  --fs-base:  1rem;
+  --fs-md:    1.125rem;
+  --fs-lg:    1.25rem;
+  --fs-xl:    1.5rem;
+  --fs-2xl:   2rem;
+  --fs-3xl:   2.5rem;
+  --fs-4xl:   3.25rem;
+  --fs-5xl:   4rem;
+
+  /* Pesos */
+  --fw-light:   300;
+  --fw-regular: 400;
+  --fw-medium:  500;
+  --fw-semi:    600;
+  --fw-bold:    700;
+
+  /* ── Espaciado ── */
+  --space-xs:   0.25rem;
+  --space-sm:   0.5rem;
+  --space-md:   1rem;
+  --space-lg:   1.5rem;
+  --space-xl:   2rem;
+  --space-2xl:  3rem;
+  --space-3xl:  4rem;
+  --space-4xl:  6rem;
+
+  /* ── Bordes ── */
+  --radius-sm:   4px;
+  --radius-md:   8px;
+  --radius-lg:   16px;
+  --radius-xl:   24px;
+  --radius-full: 9999px;
+
+  /* ── Sombras ── */
+  --shadow-xs:    0 1px 3px rgba(0,0,0,.06);
+  --shadow-sm:    0 2px 8px rgba(0,0,0,.07);
+  --shadow-md:    0 4px 20px rgba(0,0,0,.09);
+  --shadow-lg:    0 8px 40px rgba(0,0,0,.12);
+  --shadow-plum:  0 4px 24px rgba(107,45,94,.22);
+
+  /* ── Transiciones ── */
+  --transition-fast:  150ms ease;
+  --transition-base:  280ms ease;
+  --transition-slow:  420ms ease;
+
+  /* ── Layout ── */
+  --container-max:  1180px;
+  --nav-height:     76px;
+
+  /* ── Z-index ── */
+  --z-dropdown: 100;
+  --z-sticky:   200;
+  --z-overlay:  300;
+  --z-modal:    400;
+}
